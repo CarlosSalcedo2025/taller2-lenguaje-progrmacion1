@@ -24,5 +24,6 @@ public class RestExceptionHandler {
         body.put("detalles", ex.getBindingResult().getFieldErrors()
                 .stream().map(fe -> fe.getField() + ": " + fe.getDefaultMessage()).toList());
         return ResponseEntity.badRequest().body(body);
+
     }
 }
